@@ -1,0 +1,83 @@
+
+  body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #ffe6eb;
+  }
+
+  h1 {
+    margin-bottom: 30px;
+  }
+
+  button {
+    padding: 12px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 
+      transform 0.15s ease,
+      box-shadow 0.15s ease,
+      background-color 0.2s ease;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  }
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+  }
+  button:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+      
+
+  #yesBtn {
+    background: linear-gradient(135deg, #ff4d6d, #ff758f);
+    color: white;
+  }
+  #yesBtn:hover {
+    background: linear-gradient(135deg, #ff5f7d, #ff8fa3);
+  }  
+
+  #noBtn {
+    background-color: #9e9e9e;
+    color: white;
+    position: relative;
+    transition: left 0.25s ease, top 0.25s ease;
+  }
+  
+  body::before {
+    content: "💗 💕 💖 💘 💝";
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    opacity: 0.15;
+    pointer-events: none;
+  }
+  
+  #valentineGif {
+    width: 180px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+  }
+  .buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    height: 60px;        /* ✅ reserve space */
+    align-items: center;
+    justify-content: center;
+  }
+  button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 77, 109, 0.4);
+  }
+  
